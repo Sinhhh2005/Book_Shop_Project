@@ -1,0 +1,68 @@
+.register-container {
+    width: 350px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: auto;
+}
+
+.register-container h2 {
+    margin: 0 0 10px;
+    font-size: 20px;
+}
+
+.register-container p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+.btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 3px;
+    margin: 5px 0;
+}
+
+.register-btn {
+    background: #ff8800;
+    color: white;
+}
+
+.google-btn {
+    background: white;
+    border: 1px solid #007bff;
+    color: #007bff;
+}
+
+.facebook-btn {
+    background: white;
+    border: 1px solid #dc3545;
+    color: #dc3545;
+}
+
+.login-text {
+    font-size: 14px;
+    color: #666;
+    margin: 10px 0;
+}
+
+.login-btn {
+    background: #dc3545;
+    color: white;
+}

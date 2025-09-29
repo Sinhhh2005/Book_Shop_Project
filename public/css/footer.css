@@ -1,0 +1,13 @@
+footer a {
+    text-decoration: none !important;
+    color: #333; /* Màu mặc định */
+}
+
+footer a:hover {
+    color: #ff8800; /* Màu khi di chuột vào */
+}
+
+footer ul {
+    padding-left: 0;
+    list-style: none;
+}

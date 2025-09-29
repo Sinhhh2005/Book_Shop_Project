@@ -1,0 +1,159 @@
+/* --- CÀI ĐẶT CƠ BẢN --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #1a1a1a;
+    color: white;
+    padding: 20px;
+}
+
+/* --- THANH ĐIỀU HƯỚNG ADMIN --- */
+nav {
+    background: #121212;
+    padding: 10px 0;
+    border-bottom: 3px solid yellow;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+}
+
+nav ul li {
+    padding: 10px 20px;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+}
+
+nav ul li:hover, nav ul li.active {
+    background: yellow;
+    color: black;
+    font-weight: bold;
+}
+
+/* --- TIÊU ĐỀ --- */
+h2 {
+    text-align: center;
+    color: #FFD700;
+    margin-bottom: 20px;
+}
+
+/* --- BẢNG QUẢN LÝ NGƯỜI DÙNG --- */
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #222;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.admin-table th, .admin-table td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #444;
+}
+
+.admin-table th {
+    background: #007bff;
+    color: white;
+    font-weight: bold;
+}
+
+.admin-table tr:nth-child(even) {
+    background: #2a2a2a;
+}
+
+.admin-table tr:hover {
+    background: #3a3a3a;
+}
+
+/* --- TRẠNG THÁI NGƯỜI DÙNG --- */
+.active {
+    color: limegreen;
+    font-weight: bold;
+}
+
+.banned {
+    color: red;
+    font-weight: bold;
+}
+
+/* --- FORM CHỈNH SỬA --- */
+.inline-form {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+}
+
+.inline-form select, .inline-form button {
+    padding: 6px 10px;
+    border-radius: 5px;
+    border: 1px solid #444;
+}
+
+.inline-form select {
+    background: #333;
+    color: white;
+}
+
+/* --- BUTTON HÀNH ĐỘNG --- */
+.admin-actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* Nút Lưu */
+.update-btn {
+    background: #007bff;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.update-btn:hover {
+    background: #0056b3;
+}
+
+/* Nút Khóa */
+.lock {
+    background: #dc3545;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.lock:hover {
+    background: #c82333;
+}
+
+/* Nút Mở khóa */
+.unlock {
+    background: #28a745;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.unlock:hover {
+    background: #218838;
+}

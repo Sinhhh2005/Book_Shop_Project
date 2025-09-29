@@ -1,0 +1,114 @@
+/* Tổng thể */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4; /* Nền xám nhạt */
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Thanh điều hướng */
+nav ul {
+    display: flex;
+    list-style: none;
+    padding: 15px 0;
+    background: #ffffff; /* Đổi nền sáng */
+    justify-content: center;
+    border-bottom: 3px solid #ffcc00;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+nav ul li {
+    padding: 12px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #333;
+    transition: 0.3s;
+    border-radius: 5px;
+}
+
+nav ul li:hover {
+    background: #ffcc00;
+    color: #000;
+}
+
+nav ul li.active {
+    background: #ffcc00;
+    color: #000;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Căn chỉnh nội dung chính */
+#content {
+    padding: 20px;
+    background: #ffffff;
+    color: #333;
+    min-height: 500px; /* Tăng chiều cao tối thiểu */
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+    overflow: hidden; /* Ngăn chặn tràn nội dung */
+    opacity: 1;
+    transition: opacity 0.3s ease-in-out;
+}
+#content.loading {
+    opacity: 0.5;
+    pointer-events: none; /* Tránh bị bấm khi đang tải */
+}
+
+/* Đảm bảo bảng không bị đè lên nhau */
+table {
+    width: auto;
+    max-width: 100%;
+}
+
+/* Thêm khoảng cách giữa các bảng */
+table + table {
+    margin-top: 30px;
+}
+
+
+/* Tiêu đề */
+h1 {
+    text-align: center;
+    color: #222;
+    padding: 20px 0;
+}
+
+/* Bảng danh sách */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background: #ffcc00;
+    color: #000;
+}
+
+td {
+    background: #fff;
+}
+
+/* Nút */
+button {
+    background: #ffcc00;
+    color: #000;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #e6b800;
+}
